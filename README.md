@@ -33,4 +33,4 @@ Fiecare intrare are site-ul, codul, valoarea reducerii si o descriere scurta.
 
 Face parte din proiectul Cuponoman, un agregator de reduceri pentru magazine online din Romania.
 
-Mai multe oferte gasesti la [https://cuponoman.ro/magazin/gryxx](https://cuponoman.ro/magazin/gryxx)...
+Cuvinte cheie: cod promotional, cod reducere, voucher, [cupon Gryxx](https://cuponoman.ro/magazin/gryxx) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
